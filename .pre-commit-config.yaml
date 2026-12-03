@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Lint Python modules and notebook cells
+        entry: ruff check --select E9,F
+        language: system
+        types_or: [python, jupyter]
+      - id: notebook-check
+        name: Validate notebooks and keep experiment outputs out of Git
+        entry: python tools/check_notebooks.py
+        language: system
+        types: [jupyter]
