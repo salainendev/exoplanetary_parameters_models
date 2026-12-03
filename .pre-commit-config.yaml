@@ -4,10 +4,13 @@ repos:
       - id: ruff
         name: Lint Python modules and notebook cells
         entry: ruff check --select E9,F
-        language: system
+        language: python
+        additional_dependencies: [ruff==0.16.10]
         types_or: [python, jupyter]
       - id: notebook-check
         name: Validate notebooks and keep experiment outputs out of Git
         entry: python tools/check_notebooks.py
-        language: system
+        language: python
+        additional_dependencies: ["nbformat>=5.10,<6"]
         types: [jupyter]
+
