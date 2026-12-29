@@ -2,7 +2,7 @@
 
 Companion notebooks for *Neural-network-assisted parameter-space exploration of evaporating exoplanet atmospheres from He I 10830 Å transit absorption profiles* by K. S. Shcherbakov, M. I. Blumenau, M. Rumenskikh, S. S. Sharipov and I. F. Shaikhislamov.
 
-The notebooks compare a five-feature XGBoost baseline, a residual SE-CNN and a Chronos-T5 encoder on 614 synthetic spectra. Notebook 3 uses the supplied weights to predict atmospheric parameters from a single spectrum. The included dataset contains synthetic profiles only.
+The notebooks compare a five-feature XGBoost baseline, a residual SE-CNN and a Chronos-T5 encoder on 614 synthetic spectra. Notebook 3 uses the supplied weights to predict atmospheric parameters from a single spectrum, including the published profiles in `data/observations/`.
 
 ## Run locally
 
